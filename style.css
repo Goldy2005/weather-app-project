@@ -1,0 +1,68 @@
+body{
+    background-color: skyblue;
+    height:100vh;
+    margin : 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#box{
+    background-color: white;
+    height: 500px;
+    width: 500px;
+    border-radius: 5%;    
+    box-shadow: 0 0 100px  grey;
+}
+#search{
+    margin-left: 90px;
+}
+input{
+    height: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+button{
+    height: 26px;
+}
+#city-name-temp{
+    background-color:white;
+    height: 270px;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 20px grey;
+    text-align: center;
+    font-size: 30px;
+}
+#city-temp{
+
+    font-size: 100px;
+
+}
+#footer{
+    background-color: white;
+    height: 100px;
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.box{
+     background-color: white;
+    box-shadow: 4px 4px 10px grey;
+    height : 120px;
+    width: 166px;
+    text-align: center;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 30px;
+    border-radius: 20%;
+}
+#wind,#humidity,#feels-like{
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
